@@ -1,1 +1,1 @@
-{"name":"PodBrain","short_name":"PodBrain","start_url":"./","scope":"./","display":"standalone","background_color":"#2b1a3f","theme_color":"#2b1a3f","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name":"PodBrain","short_name":"PodBrain","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#2b1a3f","theme_color":"#2b1a3f","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
